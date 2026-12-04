@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>체리로그 사주명리 리포트 | 2027 신년운세 · 아기 · 평생 · 부부궁합</title>
+<meta name="description" content="태어난 날의 여덟 글자로 읽는 2027년의 흐름과 아이의 기질. A4 PDF 리포트를 24시간 안에 이메일로 보내 드립니다. 1,100원부터 · 입금 후 24시간 내 발송.">
+<meta name="theme-color" content="#080D18">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027 정미년 신년운세 · 우리 아기 사주 리포트">
+<meta property="og:description" content="여덟 글자로 읽는 2027년, 그리고 아이의 첫 사주. A4 PDF · 1,100원부터 · 입금 후 24시간 내 발송.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#080D18;
+    --night-2:#0C1424;
+    --night-3:#111B2E;
+    --ink:#F3EEE4;
+    --ink-dim:#B4AB9B;
+    --ink-faint:#8A8172;
+    --gold:#C7A96E;
+    --gold-hi:#E6CD96;
+    --line:rgba(199,169,110,.24);
+    --line-soft:rgba(199,169,110,.13);
+    --paper:#F7F2E8;
+    --paper-2:#EFE7D8;
+    --paper-ink:#241F19;
+    --paper-dim:#6C6355;
+    --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",system-ui,sans-serif;
+    --serif:"Gowun Batang","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+    --maxw:720px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--night);color:var(--ink);
+    font-family:var(--sans);font-size:16px;line-height:1.75;
+    letter-spacing:-0.01em;word-break:keep-all;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  .serif{font-family:var(--serif)}
+  .eyebrow{
+    font-size:11px;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--gold);font-weight:700;
+  }
+  .rule{height:1px;background:var(--line);border:0;margin:0}
+  .eyebrow-row{display:flex;align-items:center;gap:14px}
+  .eyebrow-row::before,.eyebrow-row::after{content:"";height:1px;background:var(--line);flex:1}
+  .eyebrow-row span{white-space:nowrap}
+
+  /* ---------- 상단 표시줄 ---------- */
+  .topbar{
+    position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center;
+    padding:16px 22px;font-size:10.5px;letter-spacing:.26em;color:var(--ink-faint);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .topbar b{color:var(--gold);font-weight:700}
+
+  /* ---------- 히어로 ---------- */
+  .hero{position:relative;overflow:hidden;padding:58px 0 64px;isolation:isolate}
+  .hero::before{
+    content:"";position:absolute;inset:-10% -20% auto;height:150%;z-index:-2;
+    background:
+      radial-gradient(38% 42% at 50% 26%, rgba(120,146,196,.18), transparent 70%),
+      radial-gradient(60% 46% at 50% 108%, rgba(199,169,110,.14), transparent 72%),
+      linear-gradient(180deg,#0A1120 0%,#070C16 62%,#080D18 100%);
+  }
+  .stars{position:absolute;inset:0;z-index:-1;opacity:.85}
+  .stars i{position:absolute;border-radius:50%;background:#EAE3D2;box-shadow:0 0 6px rgba(234,227,210,.5)}
+  .hero h1{
+    font-family:var(--serif);font-weight:700;
+    font-size:clamp(27px,7.9vw,44px);line-height:1.32;letter-spacing:-.03em;
+    margin:16px 0 0;
+  }
+  .hero h1 em{font-style:normal;color:var(--gold-hi)}
+  .lead{margin:20px 0 0;color:var(--ink-dim);font-size:15.5px;line-height:1.85;max-width:33em}
+  .price-row{display:flex;align-items:baseline;gap:10px;margin:28px 0 0;flex-wrap:wrap}
+  .price{font-family:var(--serif);font-size:34px;font-weight:700;letter-spacing:-.02em}
+  .price small{font-size:15px;font-weight:400;color:var(--ink-dim);margin-left:2px;font-family:var(--sans)}
+  .price-tag{
+    font-size:11px;letter-spacing:.16em;color:#1A1409;background:var(--gold);
+    padding:4px 9px;border-radius:2px;font-weight:700;transform:translateY(-4px);
+  }
+  .cta-row{display:flex;flex-direction:column;gap:10px;margin:26px 0 0}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    min-height:56px;padding:0 22px;border-radius:3px;text-decoration:none;
+    font-weight:700;font-size:16px;letter-spacing:-.01em;border:1px solid transparent;
+    transition:transform .18s ease,background .18s ease,border-color .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-gold{background:linear-gradient(180deg,#E4C994,#C29B5C);color:#171207;box-shadow:0 10px 26px -14px rgba(199,169,110,.9)}
+  .btn-ghost{border-color:var(--line);color:var(--ink);background:rgba(255,255,255,.02)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin:22px 0 0;padding:0;list-style:none;color:var(--ink-faint);font-size:12.5px}
+  .hero-meta li{display:flex;align-items:center;gap:7px}
+  .hero-meta li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold);opacity:.8}
+
+  /* ---------- 섹션 ---------- */
+  section{padding:76px 0}
+  .sec-head{margin-bottom:30px}
+  .sec-head h2{
+    font-family:var(--serif);font-weight:700;font-size:clamp(23px,6.4vw,29px);
+    line-height:1.42;letter-spacing:-.03em;margin:14px 0 0;
+  }
+  .sec-head p{margin:12px 0 0;color:var(--ink-dim);font-size:14.5px;line-height:1.8}
+  .bg-night-2{background:linear-gradient(180deg,#090F1B,#0B1322)}
+  .bg-paper{background:var(--paper);color:var(--paper-ink)}
+  .bg-paper .sec-head p,.bg-paper .muted{color:var(--paper-dim)}
+  .bg-paper .eyebrow{color:#9A7434}
+
+  /* ---------- 미리보기 (구성 예시) ---------- */
+  .preview-strip{
+    display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;
+    padding:4px 22px 18px;margin:0;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+  }
+  .preview-strip::-webkit-scrollbar{display:none}
+  .page-mock{
+    flex:0 0 74%;max-width:290px;scroll-snap-align:center;
+    background:linear-gradient(170deg,#FBF7EF,#F1E9DA);color:var(--paper-ink);
+    border-radius:3px;padding:20px 18px 16px;position:relative;
+    box-shadow:0 22px 40px -26px rgba(0,0,0,.9),0 0 0 1px rgba(199,169,110,.22);
+    min-height:392px;display:flex;flex-direction:column;
+  }
+  .page-mock::after{
+    content:"";position:absolute;inset:7px;border:1px solid rgba(154,116,52,.20);border-radius:2px;pointer-events:none;
+  }
+  .pm-head{display:flex;justify-content:space-between;align-items:baseline;font-size:8px;letter-spacing:.22em;color:#9A7434;font-weight:700}
+  .pm-head i{font-style:normal;color:#B9AE9A}
+  .pm-title{font-family:var(--serif);font-size:19px;line-height:1.45;margin:16px 0 0;letter-spacing:-.02em}
+  .pm-title span{display:block;font-size:10px;letter-spacing:.24em;color:#9A7434;margin-bottom:7px}
+  .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 0;text-align:center}
+  .pillars div{padding:7px 0 6px;border-top:1px solid rgba(154,116,52,.3);border-bottom:1px solid rgba(154,116,52,.16)}
+  .pillars b{display:block;font-family:var(--serif);font-size:19px;font-weight:400;line-height:1.5}
+  .pillars small{display:block;font-size:8.5px;letter-spacing:.18em;color:#9A7434}
+  .obar{margin:14px 0 0;display:grid;gap:7px}
+  .obar-row{display:grid;grid-template-columns:16px 1fr 22px;align-items:center;gap:8px;font-size:9px;color:#6C6355}
+  .obar-row span:first-child{font-family:var(--serif);font-size:11px;color:#4A4235}
+  .obar-bar{height:5px;background:rgba(154,116,52,.14);border-radius:3px;overflow:hidden}
+  .obar-bar i{display:block;height:100%;background:linear-gradient(90deg,#C7A96E,#A9853F);border-radius:3px}
+  .mrows{margin:12px 0 0;display:grid;gap:0}
+  .mrows div{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid rgba(154,116,52,.13);font-size:9.5px;line-height:1.5;color:#4A4235}
+  .mrows b{font-weight:700;color:#9A7434;font-size:9px;letter-spacing:.06em}
+  .pm-foot{margin-top:auto;padding-top:12px;font-size:8px;letter-spacing:.2em;color:#B9AE9A;display:flex;justify-content:space-between}
+  .swipe-hint{margin:0;font-size:12px;color:var(--ink-faint);letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+  .swipe-hint::after{content:"";flex:1;height:1px;background:var(--line-soft)}
+  .note{font-size:12.5px;color:var(--ink-faint);margin-top:12px}
+
+  /* ---------- 두 가지 리포트 ---------- */
+  .cards{display:grid;gap:14px}
+  .card{
+    position:relative;border:1px solid var(--line-soft);border-radius:4px;padding:24px 22px 22px;
+    background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.008));
+  }
+  .card .k{font-size:10.5px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+  .card h3{font-family:var(--serif);font-size:21px;line-height:1.45;margin:10px 0 0;letter-spacing:-.02em}
+  .card p{margin:10px 0 0;font-size:14px;color:var(--ink-dim);line-height:1.8}
+  .card ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+  .card li{font-size:13.5px;color:var(--ink-dim);display:grid;grid-template-columns:14px 1fr;gap:8px;line-height:1.7}
+  .card li::before{content:"·";color:var(--gold)}
+  .card .tagline{margin-top:16px;padding-top:13px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--ink-faint);letter-spacing:.02em;display:flex;justify-content:space-between;gap:12px}
+  .card .tagline b{color:var(--ink);font-weight:700}
+
+  /* ---------- 구성 목록(탭) ---------- */
+  .tabs{display:flex;gap:8px;margin:0 0 22px;border-bottom:1px solid rgba(154,116,52,.2);padding-bottom:0}
+  .tab{
+    appearance:none;background:none;border:0;border-bottom:2px solid transparent;
+    color:var(--paper-dim);font-family:var(--sans);font-size:14px;font-weight:700;
+    padding:10px 12px;margin-bottom:-1px;cursor:pointer;letter-spacing:-.01em;
+  }
+  .tab[aria-selected="true"]{color:var(--paper-ink);border-bottom-color:#A9853F}
+  .toc{list-style:none;margin:0;padding:0;display:grid;gap:0}
+  .toc li{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid rgba(154,116,52,.14)}
+  .toc .n{font-family:var(--serif);font-size:13px;color:#A9853F;letter-spacing:.06em;padding-top:2px}
+  .toc h4{margin:0;font-size:15.5px;font-weight:700;letter-spacing:-.02em;color:var(--paper-ink)}
+  .toc p{margin:3px 0 0;font-size:13px;color:var(--paper-dim);line-height:1.7}
+  [role="tabpanel"][hidden]{display:none}
+
+  /* ---------- 주문 ---------- */
+  .acct{
+    border:1px solid var(--line);border-radius:4px;padding:20px;
+    background:linear-gradient(170deg,rgba(199,169,110,.10),rgba(199,169,110,.02));
+  }
+  .acct .bank{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+  .acct .num{font-family:var(--serif);font-size:24px;letter-spacing:.03em;margin:8px 0 0;font-weight:700}
+  .acct .owner{font-size:13px;color:var(--ink-dim);margin:4px 0 0}
+  .copy-btn{
+    margin-top:16px;width:100%;min-height:48px;border-radius:3px;border:1px solid var(--line);
+    background:rgba(255,255,255,.04);color:var(--ink);font-family:var(--sans);font-size:14px;font-weight:700;
+    display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;
+  }
+  .copy-btn:active{background:rgba(199,169,110,.18)}
+  .steps{margin:34px 0 0;padding:0;list-style:none;display:grid;gap:0;counter-reset:s}
+  .steps li{position:relative;padding:0 0 26px 46px;counter-increment:s}
+  .steps li::before{
+    content:counter(s);position:absolute;left:0;top:-2px;width:29px;height:29px;border-radius:50%;
+    border:1px solid var(--line);color:var(--gold);font-family:var(--serif);font-size:13px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .steps li::after{content:"";position:absolute;left:14px;top:30px;bottom:2px;width:1px;background:var(--line-soft)}
+  .steps li:last-child::after{display:none}
+  .steps h4{margin:0 0 4px;font-size:15.5px;letter-spacing:-.02em}
+  .steps p{margin:0;font-size:13.5px;color:var(--ink-dim);line-height:1.8}
+
+  /* ---------- FAQ ---------- */
+  details{border-bottom:1px solid rgba(154,116,52,.16);padding:4px 0}
+  details summary{
+    list-style:none;cursor:pointer;padding:16px 30px 16px 0;position:relative;
+    font-size:14.5px;font-weight:700;color:var(--paper-ink);letter-spacing:-.02em;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{
+    content:"+";position:absolute;right:2px;top:14px;color:#A9853F;font-size:18px;font-weight:400;
+    transition:transform .2s ease;
+  }
+  details[open] summary::after{transform:rotate(45deg)}
+  details .ans{padding:0 0 18px;font-size:13.5px;color:var(--paper-dim);line-height:1.85}
+
+  /* ---------- 마무리 ---------- */
+  .closing{text-align:center;padding:78px 0 92px;position:relative;overflow:hidden}
+  .closing::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:radial-gradient(60% 50% at 50% 100%,rgba(199,169,110,.16),transparent 70%);
+  }
+  .closing h2{font-family:var(--serif);font-size:clamp(23px,6.6vw,30px);line-height:1.45;margin:16px 0 0;letter-spacing:-.03em}
+  .closing p{color:var(--ink-dim);font-size:14.5px;margin:14px auto 0;max-width:26em;line-height:1.85}
+  .closing .btn{margin-top:26px}
+
+  footer{padding:26px 0 40px;border-top:1px solid var(--line-soft);color:var(--ink-faint);font-size:11.5px;line-height:1.9}
+  footer p{margin:0}
+  footer .brand{letter-spacing:.26em;font-size:10px;color:var(--gold);margin-bottom:8px}
+
+  /* ---------- 하단 고정 CTA ---------- */
+  .sticky{
+    position:fixed;left:0;right:0;bottom:0;z-index:20;
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(8,13,24,.92);backdrop-filter:blur(12px);
+    border-top:1px solid var(--line-soft);
+    display:flex;gap:10px;align-items:center;
+    transform:translateY(120%);transition:transform .35s cubic-bezier(.2,.8,.2,1);
+  }
+  .sticky.on{transform:none}
+  .sticky .s-price{flex:1;font-size:11px;color:var(--ink-faint);line-height:1.4}
+  .sticky .s-price b{display:block;font-family:var(--serif);font-size:17px;color:var(--ink);letter-spacing:-.02em}
+  .sticky .btn{min-height:48px;font-size:14.5px;padding:0 18px;white-space:nowrap}
+
+  /* ---------- 토스트 ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+    background:var(--paper);color:var(--paper-ink);font-size:13px;font-weight:700;
+    padding:11px 18px;border-radius:3px;box-shadow:0 16px 40px -18px rgba(0,0,0,.9);
+    opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:30;white-space:nowrap;
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- 등장 애니메이션 ---------- */
+  .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .rv{opacity:1;transform:none;transition:none}
+    .sticky{transition:none}
+  }
+
+  /* ---------- 데스크톱 ---------- */
+  @media (min-width:760px){
+    .hero{padding:92px 0 84px}
+    .cta-row{flex-direction:row}
+    .cta-row .btn{flex:1;max-width:250px}
+    .cards{grid-template-columns:1fr 1fr}
+    .preview-strip{overflow:visible;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr)}
+    .page-mock{flex:none;max-width:none}
+    section{padding:96px 0}
+    .sticky{display:none}
+  }
+
+  /* ---------- 커스텀 신청 폼 ---------- */
+  .order-box{
+    margin-top:34px;padding:28px 22px;border-radius:16px;
+    background:var(--night-2);border:1px solid var(--line);
+  }
+  .order-box h3{margin:0 0 6px;font-family:var(--serif);font-size:21px;color:var(--gold-hi)}
+  .order-box .sub{margin:0 0 22px;font-size:13.5px;color:var(--ink-dim)}
+  .fg{margin-bottom:18px}
+  .fg label.lbl{display:block;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:7px}
+  .fg label.lbl em{font-style:normal;color:var(--gold);margin-left:3px}
+  .fg .hint{font-size:12px;color:var(--ink-faint);margin:-3px 0 8px}
+  .inp, .ta{
+    width:100%;padding:12px 14px;border-radius:10px;
+    background:var(--night);border:1px solid var(--line);
+    color:var(--ink);font-family:var(--sans);font-size:14.5px;outline:none;
+    transition:border-color .18s;
+  }
+  .inp:focus, .ta:focus{border-color:var(--gold)}
+  .ta{min-height:82px;resize:vertical}
+  .chk-list{display:grid;gap:9px}
+  .chk-item{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:12px 14px;border-radius:10px;background:var(--night);
+    border:1px solid var(--line-soft);cursor:pointer;font-size:14px;
+    transition:border-color .18s, background .18s;
+  }
+  .chk-item:has(input:checked){border-color:var(--gold);background:rgba(199,169,110,.08)}
+  .chk-item .left{display:flex;align-items:center;gap:10px}
+  .chk-item input{accent-color:var(--gold);width:17px;height:17px;margin:0}
+  .chk-item b{color:var(--gold-hi);white-space:nowrap;font-size:14px}
+  .radio-row{display:flex;gap:10px}
+  .radio-pill{
+    flex:1;display:flex;align-items:center;justify-content:center;gap:7px;
+    padding:11px;border-radius:10px;background:var(--night);border:1px solid var(--line-soft);
+    cursor:pointer;font-size:14px;
+  }
+  .radio-pill:has(input:checked){border-color:var(--gold);background:rgba(199,169,110,.1);color:var(--gold-hi);font-weight:700}
+  .radio-pill input{accent-color:var(--gold);margin:0}
+  .total-bar{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:14px 16px;border-radius:10px;margin:20px 0 18px;
+    background:rgba(199,169,110,.1);border:1px solid var(--line);
+  }
+  .total-bar span{font-size:13.5px;color:var(--ink-dim)}
+  .total-bar strong{font-size:20px;color:var(--gold-hi);font-family:var(--serif)}
+  .done-box{
+    display:none;text-align:center;padding:34px 18px;
+    background:rgba(199,169,110,.08);border:1px solid var(--gold);border-radius:14px;
+  }
+  .done-box h4{margin:0 0 8px;font-family:var(--serif);font-size:21px;color:var(--gold-hi)}
+  .done-box p{margin:0;font-size:14.5px;color:var(--ink-dim)}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span><b>丁未</b> · 2027 SAJU REPORT</span>
+  <span>PDF · 이메일 발송</span>
+</div>
+
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">2027 丁未年 · 정미년 신년운세</p>
+    <h1>새해의 문 앞에서,<br><em>2027 신년운세</em> &amp;<br>우리 아기 사주 리포트</h1>
+    <p class="lead">
+      태어난 날의 여덟 글자를 절기와 간지로 세워, 다가오는 한 해의 흐름과
+      아이가 타고난 결을 정성껏 풀어 썼습니다. A4 PDF로 만들어 이메일로 보내 드립니다.
+    </p>
+
+    <div class="price-row">
+      <span class="price">1,100<small>원</small></span>
+      <span class="price-tag">오픈 특가</span>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-gold" href="#order-form">지금 바로 신청하기</a>
+      <a class="btn btn-ghost" href="#preview">리포트 구성 보기</a>
+    </div>
+
+    <ul class="hero-meta">
+      <li>A4 PDF</li>
+      <li>입금 확인 후 24시간 이내 발송</li>
+      <li>신년운세 · 아기 사주 택 1</li>
+    </ul>
+  </div>
+</header>
+
+<!-- ================= 미리보기 ================= -->
+<section id="preview">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Preview</p>
+      <h2>이런 리포트를 써 드립니다</h2>
+      <p>표지부터 마지막 장까지, 한 사람의 사주를 처음부터 끝까지 읽어 내려가는 구성입니다.</p>
+    </div>
+  </div>
+
+  <div class="preview-strip" aria-label="리포트 페이지 구성 예시">
+    <!-- 1. 표지 -->
+    <article class="page-mock">
+      <div class="pm-head"><span>2027 신년운세</span><i>01</i></div>
+      <h3 class="pm-title"><span>JEONGM I YEAR</span>서연 님의<br>2027년</h3>
+      <div class="pillars">
+        <div><small>년</small><b>乙<br>亥</b></div>
+        <div><small>월</small><b>辛<br>巳</b></div>
+        <div><small>일</small><b>甲<br>申</b></div>
+        <div><small>시</small><b>戊<br>子</b></div>
+      </div>
+      <div class="mrows">
+        <div><b>일간</b><span>곧게 뻗는 큰 나무, 소신과 설계의 사람</span></div>
+        <div><b>2027</b><span>정미년 · 문이 열리는 해</span></div>
+      </div>
+      <div class="pm-foot"><span>SAJU REPORT</span><span>2027</span></div>
+    </article>
+
+    <!-- 2. 오행 -->
+    <article class="page-mock">
+      <div class="pm-head"><span>오행의 균형</span><i>03</i></div>
+      <h3 class="pm-title"><span>FIVE ELEMENTS</span>다섯 기운의<br>배합</h3>
+      <div class="obar">
+        <div class="obar-row"><span>木</span><div class="obar-bar"><i style="width:82%"></i></div><span>3</span></div>
+        <div class="obar-row"><span>火</span><div class="obar-bar"><i style="width:54%"></i></div><span>2</span></div>
+        <div class="obar-row"><span>土</span><div class="obar-bar"><i style="width:27%"></i></div><span>1</span></div>
+        <div class="obar-row"><span>金</span><div class="obar-bar"><i style="width:54%"></i></div><span>2</span></div>
+        <div class="obar-row"><span>水</span><div class="obar-bar"><i style="width:27%"></i></div><span>1</span></div>
+      </div>
+      <div class="mrows">
+        <div><b>넘침</b><span>목(木) — 시작하는 힘이 강합니다</span></div>
+        <div><b>부족</b><span>수(水) — 쉬는 법을 함께 채워요</span></div>
+      </div>
+      <div class="pm-foot"><span>SAJU REPORT</span><span>03</span></div>
+    </article>
+
+    <!-- 3. 월별 -->
+    <article class="page-mock">
+      <div class="pm-head"><span>열두 달의 문</span><i>07</i></div>
+      <h3 class="pm-title"><span>MONTHLY</span>2027년<br>월별 흐름</h3>
+      <div class="mrows">
+        <div><b>3월</b><span>움직임이 트이는 달 · 새 일을 시작하기 좋습니다</span></div>
+        <div><b>5월</b><span>관계가 넓어지는 달 · 먼저 연락해 보세요</span></div>
+        <div><b>8월</b><span>잠시 숨을 고르는 달 · 무리한 확장은 금물</span></div>
+        <div><b>11월</b><span>결실을 정리하는 달 · 수확과 정돈의 시기</span></div>
+      </div>
+      <div class="pm-foot"><span>SAJU REPORT</span><span>07</span></div>
+    </article>
+  </div>
+
+  <div class="wrap">
+    <p class="swipe-hint">옆으로 넘겨 보세요</p>
+    <p class="note">위 이미지는 구성을 보여 드리기 위한 예시입니다. 실제 리포트는 신청하신 분의 사주로 새로 씁니다.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= 두 가지 리포트 ================= -->
+<section class="bg-night-2">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Two Reports</p>
+      <h2>두 가지 중 하나를 골라 주세요</h2>
+      <p>같은 가격, 같은 정성. 신청서에서 고르시면 됩니다.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <p class="k">FOR ME · 2027</p>
+        <h3>2027 정미년<br>신년운세 리포트</h3>
+        <p>다가오는 한 해, 어디서 힘이 실리고 어디서 숨을 골라야 하는지.</p>
+        <ul>
+          <li>태어난 순간의 여덟 글자와 오행의 균형</li>
+          <li>타고난 성격과 재능, 이 사람의 리듬</li>
+          <li>2027년 총운 — 세 가지 열쇠</li>
+          <li>돈이 들어오는 길 · 일과 직장</li>
+          <li>곁에 있는 사람들 · 몸과 컨디션</li>
+          <li>열두 달의 문 — 월별 흐름</li>
+          <li>부족한 기운을 채우는 개운법</li>
+        </ul>
+        <div class="tagline"><span>A4 PDF · 8페이지</span><b>1,100원</b></div>
+      </article>
+
+      <article class="card">
+        <p class="k">FOR BABY · 첫 사주</p>
+        <h3>우리 아기<br>사주·기질·육아 리포트</h3>
+        <p>이 아이가 어떤 결로 태어났는지, 어떻게 기다려 주면 좋은지.</p>
+        <ul>
+          <li>아기의 여덟 글자와 다섯 기운의 배합</li>
+          <li>일간으로 읽는 기질 — 예민함, 활동성, 애착</li>
+          <li>타고난 재능과 잘 자라는 방향</li>
+          <li>엄마·아빠가 맞춰 주면 좋은 양육 스타일</li>
+          <li>2027년에 자라는 것 · 챙길 것</li>
+          <li>부모에게 보내는 짧은 편지</li>
+        </ul>
+        <div class="tagline"><span>A4 PDF · 10페이지</span><b>1,100원</b></div>
+      </article>
+      <article class="card">
+        <p class="k">LIFETIME · 평생 종합사주</p>
+        <h3>내 인생 전체를 읽는<br>개인 평생 종합사주</h3>
+        <p>1년 운세를 넘어 평생의 재물·직업·대운 흐름까지 한 권에.</p>
+        <ul>
+          <li>원국·합충·신살 11종·공망 심층 구조</li>
+          <li>평생 재물운 · 돈이 모이는 방식과 주의할 시기</li>
+          <li>격국별 적성·직업·연애·배우자운</li>
+          <li>10년 단위 대운 전체 로드맵 (8대운)</li>
+          <li>2027년 12개월 흐름 &amp; 평생 개운 처방</li>
+        </ul>
+        <div class="tagline"><span>A4 PDF · 11페이지</span><b>1,500원</b></div>
+      </article>
+      <article class="card">
+        <p class="k">COUPLE · 부부·커플 궁합</p>
+        <h3>두 사람의 결이 만나는<br>부부 · 커플 궁합 사주</h3>
+        <p>서로 채워주는 기운부터 싸움 패턴, 재물 관리까지 솔직하게.</p>
+        <ul>
+          <li>두 사람 원국 비교표 · 오행 상호 보완 분석</li>
+          <li>일간·일지 궁합 (합·충·원진) &amp; 궁합 점수</li>
+          <li>끌리는 이유 vs 부딪히는 지점과 화해법</li>
+          <li>결혼·동거 생활습관 &amp; 재물 주도권</li>
+          <li>두 사람의 2027년 시너지 &amp; 현실 처방 5가지</li>
+        </ul>
+        <div class="tagline"><span>A4 PDF · 10페이지</span><b>2,900원</b></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 구성 목록 ================= -->
+<section class="bg-paper" id="contents">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Contents</p>
+      <h2>한 장 한 장, 이렇게 채웁니다</h2>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="리포트 종류">
+      <button class="tab" role="tab" id="tab-2027" aria-controls="panel-2027" aria-selected="true">2027 신년운세</button>
+      <button class="tab" role="tab" id="tab-baby" aria-controls="panel-baby" aria-selected="false">아기 사주</button>
+    </div>
+
+    <ol class="toc" role="tabpanel" id="panel-2027" aria-labelledby="tab-2027">
+      <li><span class="n">01</span><div><h4>표지 — 이름과 한 줄 요약</h4><p>이 리포트의 주인공과, 올해를 한 문장으로.</p></div></li>
+      <li><span class="n">02</span><div><h4>태어난 순간의 하늘</h4><p>년·월·일·시 네 기둥의 여덟 글자와 오행의 균형을 표로 정리합니다.</p></div></li>
+      <li><span class="n">03</span><div><h4>타고난 성격과 재능</h4><p>일간으로 읽는 기질, 강점과 부러지기 쉬운 지점, 일하는 방식.</p></div></li>
+      <li><span class="n">04</span><div><h4>2027년 총운</h4><p>정미년의 큰 흐름과 올해의 세 가지 열쇠, 네 계절의 리듬.</p></div></li>
+      <li><span class="n">05</span><div><h4>돈이 들어오는 길</h4><p>재물의 문이 열리는 방식과 올해의 돈 습관, 일과 직장의 조언.</p></div></li>
+      <li><span class="n">06</span><div><h4>곁에 있는 사람들</h4><p>관계의 온도, 몸과 컨디션에서 챙길 것.</p></div></li>
+      <li><span class="n">07</span><div><h4>열두 달의 문</h4><p>월별 흐름을 한눈에 — 힘을 실을 달과 숨을 고를 달.</p></div></li>
+      <li><span class="n">08</span><div><h4>개운 — 기운을 채우는 법</h4><p>부족한 오행을 생활 속에서 보태는 현실적인 방법.</p></div></li>
+    </ol>
+
+    <ol class="toc" role="tabpanel" id="panel-baby" aria-labelledby="tab-baby" hidden>
+      <li><span class="n">01</span><div><h4>표지 — 아기의 첫 사주</h4><p>이름과 태어난 날, 그리고 이 아이를 한 문장으로.</p></div></li>
+      <li><span class="n">02</span><div><h4>태어난 날의 여덟 글자</h4><p>네 기둥과 다섯 기운의 배합을 아기 눈높이의 언어로.</p></div></li>
+      <li><span class="n">03</span><div><h4>이 아이의 기질</h4><p>예민함과 활동성, 애착의 결 — 타고난 힘과 재능.</p></div></li>
+      <li><span class="n">04</span><div><h4>엄마·아빠가 맞춰 주면 좋은 것</h4><p>달래는 방식, 잠투정, 낯가림 — 양육 스타일 가이드.</p></div></li>
+      <li><span class="n">05</span><div><h4>2027년에 자라는 것</h4><p>돌 무렵까지의 성장 포인트와 부모가 챙길 것.</p></div></li>
+      <li><span class="n">06</span><div><h4>부모에게 보내는 편지</h4><p>사주는 정해진 표가 아니라는 것, 그래서 더 편하게 아이를 볼 수 있도록.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= 주문 방법 ================= -->
+<section id="order">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">How to Order</p>
+      <h2>주문은 세 단계면 끝납니다</h2>
+      <p>카드 결제 없이 계좌이체로 진행합니다. 아래에서 상품을 고르시면 총 금액이 자동 계산됩니다.</p>
+    </div>
+
+    <div class="acct">
+      <p class="bank">입금 계좌</p>
+      <p class="num" id="acct-num">신한은행 110-458-674530</p>
+      <p class="owner">예금주 안소정</p>
+      <button class="copy-btn" type="button" id="copy-btn" data-copy="신한은행 110-458-674530">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        계좌번호 복사
+      </button>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <h4>선택한 금액을 입금합니다</h4>
+        <p>신청하실 분 이름으로 입금해 주세요. 입금자명으로 확인합니다.</p>
+      </li>
+      <li>
+        <h4>신청서를 작성합니다</h4>
+        <p>생년월일 · 태어난 시간 · 이메일 · 입금자명을 적어 주세요. 특별히 궁금한 점도 함께 남기시면 반영합니다.</p>
+      </li>
+      <li>
+        <h4>PDF가 메일함에 도착합니다</h4>
+        <p>입금 확인 후 24시간 이내에 적어 주신 이메일로 보내 드립니다. 급하신 경우 신청서에 남겨 주세요.</p>
+      </li>
+    </ol>
+
+    <div class="order-box" id="order-form">
+      <h3>사주 리포트 신청서</h3>
+      <p class="sub">아래 내용을 작성해 주시면 입금 확인 후 24시간 안에 PDF로 보내 드려요.</p>
+
+      <iframe name="hidden_iframe" id="hidden_iframe" style="display:none"></iframe>
+
+      <form id="saju-form" action="https://docs.google.com/forms/d/e/1FAIpQLSdTXw4yQjfIO6gs76CxEgD_f3e2Op-dWGDJ7Ik0wbVtHyEzKA/formResponse" method="POST" target="hidden_iframe">
+        <div class="fg">
+          <label class="lbl">리포트 종류 (복수 선택 가능)<em>*</em></label>
+          <div class="chk-list">
+            <label class="chk-item">
+              <span class="left"><input type="checkbox" name="entry.712389444" value="2027 신년운세 (8~10쪽) · 1,100원" data-price="1100"> 2027 신년운세 (9쪽)</span>
+              <b>1,100원</b>
+            </label>
+            <label class="chk-item">
+              <span class="left"><input type="checkbox" name="entry.712389444" value="우리 아기 기질·양육 사주 (10쪽 심층판) · 1,100원" data-price="1100"> 우리 아기 기질·양육 사주 (10쪽)</span>
+              <b>1,100원</b>
+            </label>
+            <label class="chk-item">
+              <span class="left"><input type="checkbox" name="entry.712389444" value="개인 평생 종합사주 (10~12쪽) · 1,500원" data-price="1500"> 개인 평생 종합사주 (11쪽)</span>
+              <b>1,500원</b>
+            </label>
+            <label class="chk-item">
+              <span class="left"><input type="checkbox" name="entry.712389444" value="부부·커플 궁합 사주 (10~12쪽) · 2,900원" data-price="2900"> 부부·커플 궁합 사주 (10쪽)</span>
+              <b>2,900원</b>
+            </label>
+            <label class="chk-item">
+              <span class="left"><input type="checkbox" name="entry.712389444" value="[인기 세트] 아기 사주 + 부부 궁합 · 3,500원 (500원 할인)" data-price="3500"> [인기 세트] 아기 사주 + 부부 궁합</span>
+              <b>3,500원</b>
+            </label>
+          </div>
+        </div>
+
+        <div class="fg">
+          <label class="lbl" for="f-name">리포트 주인공 성함<em>*</em></label>
+          <input class="inp" id="f-name" name="entry.1990556411" type="text" placeholder="예: 홍길동 (가명·닉네임도 괜찮아요)" required>
+        </div>
+
+        <div class="fg">
+          <label class="lbl">성별<em>*</em></label>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="entry.1592069444" value="여성" required> 여성</label>
+            <label class="radio-pill"><input type="radio" name="entry.1592069444" value="남성"> 남성</label>
+          </div>
+        </div>
+
+        <div class="fg">
+          <label class="lbl" for="f-birth">생년월일 및 양력/음력<em>*</em></label>
+          <input class="inp" id="f-birth" name="entry.1655662378" type="text" placeholder="예: 1995-03-21 양력 (윤달이면 윤달 표시)" required>
+        </div>
+
+        <div class="fg">
+          <label class="lbl" for="f-time">태어난 시간<em>*</em></label>
+          <input class="inp" id="f-time" name="entry.1888573707" type="text" placeholder="예: 오전 9시 30분 (모르면 '모름')" required>
+        </div>
+
+        <div class="fg">
+          <label class="lbl" for="f-extra">배우자/파트너 또는 아기 추가 정보 (선택)</label>
+          <p class="hint">부부궁합·세트 신청 시 작성해 주세요 (성함 / 성별 / 생년월일 양·음력 / 태어난 시각)</p>
+          <textarea class="ta" id="f-extra" name="entry.1770606179" placeholder="예: 박지훈 / 남성 / 1993-11-08 양력 / 오전 10시 20분"></textarea>
+        </div>
+
+        <div class="fg">
+          <label class="lbl" for="f-email">리포트 받으실 이메일 주소<em>*</em></label>
+          <input class="inp" id="f-email" name="entry.2116020561" type="email" placeholder="example@naver.com" required>
+        </div>
+
+        <div class="fg">
+          <label class="lbl" for="f-depositor">입금자명<em>*</em></label>
+          <input class="inp" id="f-depositor" name="entry.484217877" type="text" placeholder="송금하신 분 이름" required>
+        </div>
+
+        <div class="fg">
+          <label class="lbl" for="f-note">특별히 궁금한 점 (선택)</label>
+          <textarea class="ta" id="f-note" name="entry.254377822" placeholder="올해 이직운, 아기 수면/기질, 부부 소통 등 궁금한 점"></textarea>
+        </div>
+
+        <div class="total-bar">
+          <span>선택한 리포트 합계</span>
+          <strong id="total-price">0원</strong>
+        </div>
+
+        <button class="btn btn-gold" type="submit" style="width:100%;border:0;cursor:pointer">신청 완료하기</button>
+      </form>
+
+      <div class="done-box" id="done-box">
+        <h4>신청이 접수되었습니다 ✨</h4>
+        <p>신한은행 <b>110-458-674530</b> (예금주 안소정)으로<br>선택하신 금액을 입금해 주시면 24시간 안에 메일로 보내드릴게요!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= FAQ ================= -->
+<section class="bg-paper" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Q&amp;A</p>
+      <h2>자주 묻는 것들</h2>
+    </div>
+
+    <details>
+      <summary>태어난 시간을 모르는데 괜찮을까요?</summary>
+      <div class="ans">괜찮습니다. 시간을 모르신다고 적어 주시면 시주(時柱)를 제외한 세 기둥으로 읽고, 그만큼 해석의 폭이 좁아진다는 점을 리포트에 함께 적어 드립니다.</div>
+    </details>
+    <details>
+      <summary>언제 받을 수 있나요?</summary>
+      <div class="ans">입금 확인 후 24시간 이내에 신청서에 적어 주신 이메일로 PDF를 보내 드립니다. 보통은 그보다 훨씬 빨리 도착합니다.</div>
+    </details>
+    <details>
+      <summary>음력 생일인데 어떻게 적나요?</summary>
+      <div class="ans">"1995-05-12 음력" 처럼 양력·음력을 함께 적어 주세요. 윤달이면 '윤달'이라고 표시해 주시면 됩니다.</div>
+    </details>
+    <details>
+      <summary>신년운세와 아기 사주를 둘 다 받을 수 있나요?</summary>
+      <div class="ans">네. 신청서를 두 번 작성해 주시면 각각 1,100원씩, 모두 2,200원입니다. 한 번에 두 분의 사주를 신청하실 때는 신청서의 '궁금한 점'에 함께 적어 주셔도 됩니다.</div>
+    </details>
+    <details>
+      <summary>취소하거나 환불받을 수 있나요?</summary>
+      <div class="ans">제작을 시작하기 전까지는 언제든 취소하고 전액 환불받으실 수 있습니다. 신청서에 남겨 주신 이메일로 알려 주세요.</div>
+    </details>
+    <details>
+      <summary>사주를 믿어야 하나요?</summary>
+      <div class="ans">미래를 정해 두는 표가 아닙니다. 태어난 날의 기운을 상징으로 읽어, 한 해를 조금 덜 놀라고 조금 더 기다려 줄 수 있게 돕는 참고 자료입니다.</div>
+    </details>
+  </div>
+</section>
+
+<!-- ================= 마무리 ================= -->
+<section class="closing">
+  <div class="wrap">
+    <p class="eyebrow-row"><span>1,100원부터 · A4 심층 PDF</span></p>
+    <h2>한 해의 문을 여는<br>작은 지도 한 장</h2>
+    <p>정성을 다해 써서 보내 드릴게요. 새해, 조금 더 편안한 마음으로 시작하시길 바랍니다.</p>
+    <a class="btn btn-gold" href="#order-form" style="max-width:280px;margin-left:auto;margin-right:auto">지금 바로 신청하기</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="brand">SAJU REPORT · 2027</p>
+    <!-- 문의 채널은 원하시는 것으로 바꿔 주세요 (카카오톡 오픈채팅 / 인스타 / 스레드) -->
+    <p>2027 정미년 신년운세 · 우리 아기 사주 리포트</p>
+    <p>이 리포트는 전통 명리학의 절기·간지 체계로 계산한 상징 해석이며, 의료·법률·투자에 대한 조언이 아닙니다.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <div class="s-price">심층 PDF<b>1,100원~</b></div>
+  <a class="btn btn-gold" href="#order-form">신청하기</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">계좌번호를 복사했어요</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---- 히어로 별자리 ---- */
+  var stars = document.querySelector(".stars");
+  if (stars) {
+    var seed = 2027;
+    function rnd() { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < 46; i++) {
+      var s = document.createElement("i");
+      var size = rnd() < 0.86 ? 1.4 : 2.3;
+      s.style.left = (rnd() * 100).toFixed(2) + "%";
+      s.style.top = (rnd() * 92).toFixed(2) + "%";
+      s.style.width = size + "px";
+      s.style.height = size + "px";
+      s.style.opacity = (0.25 + rnd() * 0.65).toFixed(2);
+      frag.appendChild(s);
+    }
+    stars.appendChild(frag);
+  }
+
+  /* ---- 탭 ---- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        var panel = document.getElementById(t.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !on;
+      });
+    });
+  });
+
+  /* ---- 계좌번호 복사 ---- */
+  var copyBtn = document.getElementById("copy-btn");
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("on"); }, 1900);
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var text = copyBtn.getAttribute("data-copy") || "";
+      var done = function () { showToast("계좌번호를 복사했어요"); };
+      var fail = function () {
+        if (legacyCopy(text)) { done(); return; }
+        showToast("복사가 안 되면 길게 눌러 복사해 주세요");
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done, fail);
+      } else {
+        fail();
+      }
+    });
+  }
+
+  /* ---- 하단 고정 CTA ---- */
+  var sticky = document.getElementById("sticky");
+  var closing = document.querySelector(".closing");
+  function onScroll() {
+    if (!sticky) return;
+    var y = window.scrollY || window.pageYOffset;
+    var past = y > window.innerHeight * 0.75;
+    var atEnd = false;
+    if (closing) {
+      var r = closing.getBoundingClientRect();
+      atEnd = r.top < window.innerHeight * 0.5;
+    }
+    sticky.classList.toggle("on", past && !atEnd);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---- 등장 애니메이션 ---- */
+  var items = Array.prototype.slice.call(document.querySelectorAll(".sec-head, .card, .page-mock, .toc li, .acct, .steps li, details, .closing h2"));
+  if ("IntersectionObserver" in window) {
+    items.forEach(function (el) { el.classList.add("rv"); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add("in");
+          io.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---- 상품 가격 합계 & 폼 제출 ---- */
+  var chks = Array.prototype.slice.call(document.querySelectorAll('input[name="entry.712389444"]'));
+  var totalEl = document.getElementById("total-price");
+  function updateTotal() {
+    var sum = 0;
+    chks.forEach(function (c) { if (c.checked) sum += Number(c.getAttribute("data-price") || 0); });
+    if (totalEl) totalEl.textContent = sum.toLocaleString("ko-KR") + "원";
+  }
+  chks.forEach(function (c) { c.addEventListener("change", updateTotal); });
+
+  var form = document.getElementById("saju-form");
+  var doneBox = document.getElementById("done-box");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      var any = chks.some(function (c) { return c.checked; });
+      if (!any) {
+        e.preventDefault();
+        showToast("리포트 종류를 하나 이상 선택해 주세요");
+        return;
+      }
+      setTimeout(function () {
+        form.style.display = "none";
+        if (doneBox) doneBox.style.display = "block";
+      }, 450);
+    });
+  }
+})();
+</script>
+</body>
+</html>
