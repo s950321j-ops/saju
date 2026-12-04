@@ -53,6 +53,33 @@
   .eyebrow-row::before,.eyebrow-row::after{content:"";height:1px;background:var(--line);flex:1}
   .eyebrow-row span{white-space:nowrap}
 
+  /* ---------- 크리스마스 오픈 이벤트 ---------- */
+  .deal-bar{
+    position:relative;z-index:6;display:flex;align-items:center;justify-content:center;
+    gap:9px;flex-wrap:wrap;padding:10px 16px;text-align:center;
+    background:linear-gradient(90deg,#B9934F 0%,#E6CD96 32%,#F1DDAE 50%,#E6CD96 68%,#B9934F 100%);
+    color:#171207;font-size:12.5px;font-weight:700;letter-spacing:.04em;line-height:1.5;
+  }
+  .deal-bar .tree{font-size:13px}
+  .deal-bar .until{
+    font-size:11px;font-weight:700;letter-spacing:.06em;color:#3A2C12;
+    border:1px solid rgba(23,18,7,.35);border-radius:2px;padding:1px 7px;
+  }
+  .deal-note{font-size:12px;color:var(--ink-faint);margin:12px 0 0;letter-spacing:.01em}
+  .price-was{
+    font-family:var(--serif);font-size:19px;color:var(--ink-faint);
+    text-decoration:line-through;text-decoration-thickness:1.4px;
+    text-decoration-color:rgba(180,171,155,.8);transform:translateY(-2px);
+  }
+  .card .deal-flag{
+    position:absolute;top:14px;right:14px;font-size:10px;font-weight:700;letter-spacing:.09em;
+    color:var(--gold-hi);border:1px solid rgba(199,169,110,.45);border-radius:2px;
+    padding:3px 7px;background:rgba(199,169,110,.10);white-space:nowrap;
+  }
+  .tag-price{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+  .tag-price del{font-size:12px;color:var(--ink-faint);text-decoration:line-through;text-decoration-color:rgba(180,171,155,.8)}
+  .tag-price b{font-size:16px}
+
   /* ---------- 상단 표시줄 ---------- */
   .topbar{
     position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center;
@@ -312,6 +339,25 @@
   .chk-item .left{display:flex;align-items:center;gap:10px}
   .chk-item input{accent-color:var(--gold);width:17px;height:17px;margin:0}
   .chk-item b{color:var(--gold-hi);white-space:nowrap;font-size:14px}
+  .chk-price{display:flex;flex-direction:column;align-items:flex-end;line-height:1.35;white-space:nowrap}
+  .chk-price del{font-size:11px;color:var(--ink-faint);text-decoration:line-through;text-decoration-color:rgba(180,171,155,.7)}
+  .chk-price b{font-size:14px}
+  .chk-item .left{flex:1;min-width:0}
+  .form-deal{
+    margin:0 0 20px;padding:11px 14px;border-radius:10px;
+    border:1px solid rgba(199,169,110,.42);background:rgba(199,169,110,.10);
+    font-size:12.5px;color:var(--gold-hi);line-height:1.6;font-weight:700;
+  }
+  .form-deal span{color:var(--ink-dim);font-weight:600}
+  .card-set{background:linear-gradient(150deg,rgba(199,169,110,.16),rgba(199,169,110,.03));border-color:rgba(199,169,110,.38)}
+  .card-set .tagline{border-top-color:rgba(199,169,110,.3)}
+  @media (min-width:760px){
+    .card-set{grid-column:1 / -1;display:grid;grid-template-columns:1fr auto;gap:6px 32px;align-items:center;padding:26px 28px}
+    .card-set .k,.card-set h3,.card-set p{grid-column:1}
+    .card-set h3{margin-top:2px}
+    .card-set p{margin-top:4px}
+    .card-set .tagline{grid-column:2;grid-row:1 / span 3;margin:0;padding:0 0 0 28px;border-top:0;border-left:1px solid rgba(199,169,110,.3);flex-direction:column;align-items:flex-end;gap:6px}
+  }
   .radio-row{display:flex;gap:10px}
   .radio-pill{
     flex:1;display:flex;align-items:center;justify-content:center;gap:7px;
@@ -337,6 +383,12 @@
 </head>
 <body>
 
+<div class="deal-bar">
+  <span class="tree" aria-hidden="true">🎄</span>
+  <span>크리스마스 오픈 이벤트</span>
+  <span class="until">~12/25까지</span>
+</div>
+
 <div class="topbar">
   <span><b>丁未</b> · 2027 SAJU REPORT</span>
   <span>PDF · 이메일 발송</span>
@@ -355,9 +407,11 @@
     </p>
 
     <div class="price-row">
+      <del class="price-was">9,900원</del>
       <span class="price">1,100<small>원</small></span>
-      <span class="price-tag">오픈 특가</span>
+      <span class="price-tag">~12/25 특가</span>
     </div>
+    <p class="deal-note">🎄 크리스마스 오픈 이벤트 (~12/25까지) · 이후에는 정가 9,900원으로 돌아갑니다.</p>
 
     <div class="cta-row">
       <a class="btn btn-gold" href="#order-form">지금 바로 신청하기</a>
@@ -446,11 +500,12 @@
     <div class="sec-head">
       <p class="eyebrow">Four Reports</p>
       <h2>네 가지 리포트, 필요한 만큼 골라 주세요</h2>
-      <p>쪽수도 가격도 각각 다릅니다. 한 번에 두 권 이상 신청하셔도 됩니다.</p>
+      <p>쪽수도 가격도 각각 다릅니다. 한 번에 두 권 이상 신청하셔도 됩니다.<br><span style="color:var(--gold-hi)">🎄 크리스마스 오픈 이벤트 (~12/25까지) 정가에서 할인된 금액입니다.</span></p>
     </div>
 
     <div class="cards">
       <article class="card">
+        <span class="deal-flag">~12/25 특가</span>
         <p class="k">FOR ME · 2027</p>
         <h3>2027 정미년<br>신년운세 리포트</h3>
         <p>다가오는 한 해, 어디서 힘이 실리고 어디서 숨을 골라야 하는지.</p>
@@ -464,10 +519,11 @@
           <li>열두 달의 문 — 월별 흐름</li>
           <li>부족한 기운을 채우는 개운법</li>
         </ul>
-        <div class="tagline"><span>A4 PDF · 9페이지</span><b>1,100원</b></div>
+        <div class="tagline"><span>A4 PDF · 9페이지</span><span class="tag-price"><del>9,900원</del><b>1,100원</b></span></div>
       </article>
 
       <article class="card">
+        <span class="deal-flag">~12/25 특가</span>
         <p class="k">FOR BABY · 첫 사주</p>
         <h3>우리 아기<br>사주·기질·육아 리포트</h3>
         <p>이 아이가 어떤 결로 태어났는지, 어떻게 기다려 주면 좋은지.</p>
@@ -480,9 +536,10 @@
           <li>2027년에 자라는 것 · 챙길 것</li>
           <li>부모에게 보내는 짧은 편지</li>
         </ul>
-        <div class="tagline"><span>A4 PDF · 10페이지</span><b>1,100원</b></div>
+        <div class="tagline"><span>A4 PDF · 10페이지</span><span class="tag-price"><del>9,900원</del><b>1,100원</b></span></div>
       </article>
       <article class="card">
+        <span class="deal-flag">~12/25 특가</span>
         <p class="k">LIFETIME · 평생 종합사주</p>
         <h3>내 인생 전체를 읽는<br>개인 평생 종합사주</h3>
         <p>1년 운세를 넘어 평생의 재물·직업·대운 흐름까지 한 권에.</p>
@@ -493,9 +550,10 @@
           <li>10년 단위 대운 전체 로드맵 (8대운)</li>
           <li>2027년 12개월 흐름 &amp; 평생 개운 처방</li>
         </ul>
-        <div class="tagline"><span>A4 PDF · 11페이지</span><b>1,500원</b></div>
+        <div class="tagline"><span>A4 PDF · 11페이지</span><span class="tag-price"><del>12,900원</del><b>1,500원</b></span></div>
       </article>
       <article class="card">
+        <span class="deal-flag">~12/25 특가</span>
         <p class="k">COUPLE · 부부·커플 궁합</p>
         <h3>두 사람의 결이 만나는<br>부부 · 커플 궁합 사주</h3>
         <p>서로 채워주는 기운부터 싸움 패턴, 재물 관리까지 솔직하게.</p>
@@ -506,7 +564,15 @@
           <li>결혼·동거 생활습관 &amp; 재물 주도권</li>
           <li>두 사람의 2027년 시너지 &amp; 현실 처방 5가지</li>
         </ul>
-        <div class="tagline"><span>A4 PDF · 10페이지</span><b>2,900원</b></div>
+        <div class="tagline"><span>A4 PDF · 10페이지</span><span class="tag-price"><del>19,900원</del><b>2,900원</b></span></div>
+      </article>
+
+      <article class="card card-set">
+        <span class="deal-flag">BEST SET · ~12/25 특가</span>
+        <p class="k">SET · 아기 + 부부 궁합</p>
+        <h3>우리 아기 사주 + 부부 궁합<br>두 권 세트</h3>
+        <p>아기의 첫 사주와 두 사람의 궁합을 함께. 따로 받을 때보다 500원 더 저렴합니다.</p>
+        <div class="tagline"><span>A4 PDF · 20페이지</span><span class="tag-price"><del>29,800원</del><b>3,500원</b></span></div>
       </article>
     </div>
   </div>
@@ -618,6 +684,7 @@
     <div class="order-box" id="order-form">
       <h3>사주 리포트 신청서</h3>
       <p class="sub">아래 내용을 작성해 주시면 입금 확인 후 24시간 안에 PDF로 보내 드려요.</p>
+      <p class="form-deal">🎄 크리스마스 오픈 이벤트 <span>(~12/25까지)</span><br>아래 표시된 금액이 이벤트 할인가이며, 정가는 취소선으로 표시했습니다.</p>
 
       <iframe name="hidden_iframe" id="hidden_iframe" style="display:none"></iframe>
 
@@ -627,23 +694,23 @@
           <div class="chk-list">
             <label class="chk-item">
               <span class="left"><input type="checkbox" name="entry.712389444" value="2027 신년운세 (9쪽) · 1,100원" data-price="1100"> 2027 신년운세 (9쪽)</span>
-              <b>1,100원</b>
+              <span class="chk-price"><del>9,900원</del><b>1,100원</b></span>
             </label>
             <label class="chk-item">
               <span class="left"><input type="checkbox" name="entry.712389444" value="우리 아기 기질·양육 사주 (10쪽) · 1,100원" data-price="1100"> 우리 아기 기질·양육 사주 (10쪽)</span>
-              <b>1,100원</b>
+              <span class="chk-price"><del>9,900원</del><b>1,100원</b></span>
             </label>
             <label class="chk-item">
               <span class="left"><input type="checkbox" name="entry.712389444" value="개인 평생 종합사주 (11쪽) · 1,500원" data-price="1500"> 개인 평생 종합사주 (11쪽)</span>
-              <b>1,500원</b>
+              <span class="chk-price"><del>12,900원</del><b>1,500원</b></span>
             </label>
             <label class="chk-item">
               <span class="left"><input type="checkbox" name="entry.712389444" value="부부·커플 궁합 사주 (10쪽) · 2,900원" data-price="2900"> 부부·커플 궁합 사주 (10쪽)</span>
-              <b>2,900원</b>
+              <span class="chk-price"><del>19,900원</del><b>2,900원</b></span>
             </label>
             <label class="chk-item">
               <span class="left"><input type="checkbox" name="entry.712389444" value="[인기 세트] 아기 사주 + 부부 궁합 · 3,500원 (500원 할인)" data-price="3500"> [인기 세트] 아기 사주 + 부부 궁합</span>
-              <b>3,500원</b>
+              <span class="chk-price"><del>29,800원</del><b>3,500원</b></span>
             </label>
           </div>
         </div>
@@ -732,7 +799,7 @@
     </details>
     <details>
       <summary>여러 개를 함께 받을 수 있나요?</summary>
-      <div class="ans">네. 신청서에서 원하시는 리포트를 여러 개 고르시면 합계가 자동으로 계산됩니다. 예를 들어 신년운세와 아기 사주를 함께 받으시면 2,200원이고, 아기 사주 + 부부 궁합 세트는 3,500원(500원 할인)입니다. 리포트 주인공이 여러 명이면 신청서의 '배우자/파트너 또는 아기 추가 정보'에 함께 적어 주세요.</div>
+      <div class="ans">네. 신청서에서 원하시는 리포트를 여러 개 고르시면 합계가 자동으로 계산됩니다. 예를 들어 신년운세와 아기 사주를 함께 받으시면 2,200원이고, 아기 사주 + 부부 궁합 세트는 3,500원(500원 할인)입니다. 모두 크리스마스 오픈 이벤트(~12/25) 할인가 기준입니다. 리포트 주인공이 여러 명이면 신청서의 '배우자/파트너 또는 아기 추가 정보'에 함께 적어 주세요.</div>
     </details>
     <details>
       <summary>취소하거나 환불받을 수 있나요?</summary>
@@ -748,7 +815,7 @@
 <!-- ================= 마무리 ================= -->
 <section class="closing">
   <div class="wrap">
-    <p class="eyebrow-row"><span>1,100원부터 · A4 심층 PDF</span></p>
+    <p class="eyebrow-row"><span>🎄 크리스마스 오픈 이벤트 (~12/25까지)</span></p>
     <h2>한 해의 문을 여는<br>작은 지도 한 장</h2>
     <p>정성을 다해 써서 보내 드릴게요. 새해, 조금 더 편안한 마음으로 시작하시길 바랍니다.</p>
     <a class="btn btn-gold" href="#order-form" style="max-width:280px;margin-left:auto;margin-right:auto">지금 바로 신청하기</a>
@@ -765,7 +832,7 @@
 </footer>
 
 <div class="sticky" id="sticky">
-  <div class="s-price">심층 PDF<b>1,100원~</b></div>
+  <div class="s-price">🎄 ~12/25 특가<b>1,100원~</b></div>
   <a class="btn btn-gold" href="#order-form">신청하기</a>
 </div>
 
